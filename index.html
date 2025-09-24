@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sistema de Fichas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- LOGIN -->
+    <section id="loginSection" class="card active">
+      <h1>Iniciar Sesión</h1>
+      <form id="loginForm">
+        <label for="username">Nombre de Usuario:</label>
+        <input id="username" type="text" autocomplete="username" required />
+
+        <label for="password">Contraseña:</label>
+        <input id="password" type="password" autocomplete="current-password" required />
+
+        <button type="submit" id="loginBtn">Ingresar</button>
+      </form>
+      <p id="loginMessage" class="message"></p>
+    </section>
+
+    <!-- APP -->
+    <section id="appSection" class="card">
+      <header class="app-header">
+        <h2>Bienvenido, <span id="userDisplay"></span></h2>
+        <div>
+          <button id="logoutBtn">Salir</button>
+        </div>
+      </header>
+
+      <!-- Selector de ficha -->
+      <div class="controls">
+        <label for="selectFicha">Selecciona ficha</label>
+        <input list="listaFichas" id="selectFicha" placeholder="Cargando fichas…" disabled>
+        <datalist id="listaFichas"></datalist>
+      </div>
+
+      <!-- Información de la ficha -->
+      <div class="info">
+        <label for="nombrePrograma">Programa</label>
+        <input id="nombrePrograma" type="text" readonly>
+        <p>Total aprendices: <span id="conteoAprendices">0</span></p>
+      </div>
+
+      <!-- Tabla de aprendices -->
+      <div class="table-wrap">
+        <table id="tablaAprendices" class="table">
+          <thead class="table-dark">
+            <tr>
+              <th>Tipo de documento</th>
+              <th>Número de documento</th>
+              <th>Nombre</th>
+              <th>Primer apellido</th>
+              <th>Segundo apellido</th>
+              <th>Estado del aprendiz</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="6" class="text-center">Selecciona una ficha para ver aprendices.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Elaborado por: Johan Stiven Dejesus Portilla<br>
+      Tecnólogo en Análisis y Desarrollo de Software<br>
+      Ficha: 3064975
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

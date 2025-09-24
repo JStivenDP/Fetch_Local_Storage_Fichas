@@ -1,0 +1,62 @@
+*{box-sizing:border-box}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f4f6f9;
+  margin:0;
+  padding:24px;
+  color:#24303f;
+}
+.container{
+  max-width:1000px;
+  margin:0 auto;
+}
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(20,30,40,0.06);
+  margin-bottom:20px;
+  display: none;
+}
+.card.active {
+  display: block;
+}
+
+h1,h2{margin:0 0 14px 0}
+label{display:block;margin-top:8px;font-weight:600}
+input,select{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border-radius:6px;
+  border:1px solid #d7e0ea;
+}
+button{
+  margin-top:12px;
+  padding:10px 14px;
+  background:#2b8ad6;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+button:hover{opacity:.95}
+.controls{margin:12px 0}
+.table-wrap{overflow:auto;margin-top:10px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border:1px solid #e6eef6;text-align:left}
+th{background:#2b8ad6;color:white}
+.text-center{text-align:center}
+.retiro{background:#fff0f0;color:#9a1b1b;font-weight:600}
+.estado{padding:2px 6px;border-radius:4px;font-size:13px}
+.estado-formacion{background:#e0f7e9;color:#1b7a3d}
+.estado-retiro{background:#ffe0e0;color:#9a1b1b}
+.estado-cancelado{background:#fceccf;color:#8b5e00}
+.footer {
+  margin-top: 40px;
+  padding: 18px 0 10px 0;
+  text-align: center;
+  color: #888;
+  font-size: 15px;
+  background: none;
+}
