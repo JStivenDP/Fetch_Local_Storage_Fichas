@@ -1,8 +1,6 @@
-// Constantes
 const PASSWORD_OK = "adso3064975";
 const url = "https://raw.githubusercontent.com/CesarMCuellarCha/apis/main/SENA-CTPI.matriculados.json";
 
-// Elementos DOM
 const loginSection = document.getElementById("loginSection");
 const appSection = document.getElementById("appSection");
 const loginForm = document.getElementById("loginForm");
@@ -10,7 +8,6 @@ const loginMessage = document.getElementById("loginMessage");
 const userDisplay = document.getElementById("userDisplay");
 const logoutBtn = document.getElementById("logoutBtn");
 
-// Al cargar la página, si ya hay usuario guardado, mostrar app
 document.addEventListener("DOMContentLoaded", () => {
   const usuario = localStorage.getItem("usuario");
   if (usuario) {
@@ -23,7 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-// Manejo del login
 loginForm.addEventListener("submit", (e) => {
   e.preventDefault();
   const username = document.getElementById("username").value.trim();
@@ -46,7 +42,6 @@ loginForm.addEventListener("submit", (e) => {
   localStorage.setItem("usuario", username);
 });
 
-// Botón salir
 logoutBtn.addEventListener("click", () => {
   localStorage.removeItem("usuario");
   document.getElementById("tablaAprendices").innerHTML = "";
@@ -57,7 +52,6 @@ logoutBtn.addEventListener("click", () => {
   showLogin();
 });
 
-// Mostrar secciones
 function showApp() {
   loginSection.classList.remove("active");
   appSection.classList.add("active");
@@ -67,7 +61,6 @@ function showLogin() {
   loginSection.classList.add("active");
 }
 
-// ---------- CARGA DE FICHAS Y TABLA (tu código adaptado) ----------
 async function cargarFichas() {
   const input = document.getElementById("selectFicha");
   const lista = document.getElementById("listaFichas");

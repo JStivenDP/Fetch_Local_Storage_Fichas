@@ -9,7 +9,6 @@
 <body>
   <main class="container">
 
-    <!-- LOGIN -->
     <section id="loginSection" class="card active">
       <h1>Iniciar Sesión</h1>
       <form id="loginForm">
@@ -24,7 +23,6 @@
       <p id="loginMessage" class="message"></p>
     </section>
 
-    <!-- APP -->
     <section id="appSection" class="card">
       <header class="app-header">
         <h2>Bienvenido, <span id="userDisplay"></span></h2>
@@ -33,21 +31,18 @@
         </div>
       </header>
 
-      <!-- Selector de ficha -->
       <div class="controls">
         <label for="selectFicha">Selecciona ficha</label>
         <input list="listaFichas" id="selectFicha" placeholder="Cargando fichas…" disabled>
         <datalist id="listaFichas"></datalist>
       </div>
 
-      <!-- Información de la ficha -->
       <div class="info">
         <label for="nombrePrograma">Programa</label>
         <input id="nombrePrograma" type="text" readonly>
         <p>Total aprendices: <span id="conteoAprendices">0</span></p>
       </div>
 
-      <!-- Tabla de aprendices -->
       <div class="table-wrap">
         <table id="tablaAprendices" class="table">
           <thead class="table-dark">
